@@ -1,0 +1,7 @@
+<?php
+
+$users = [
+    "admin" => ["password" => "admin123", "role" => "admin"],
+    "student" => ["password" => "student123", "role" => "student"]
+];
+?>
